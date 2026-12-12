@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Denzeldeveloper
-- 👀 I’m interested in Software Eng, Testing and App Support Eng
-- 🌱 I’m currently learning Web Dev using Java 
-- 💞️ I’m looking to collaborate on Java projects
+- 👀 I’m interested in AI, Automation, and Tech Support
+- 🌱 I’m currently learning Python
+- 💞️ I’m looking to collaborate on AI and automation projects
 - 📫 How to reach me email denzeldeveloper@gmail.com & Whatsapp +254727341857
 
 <!---
